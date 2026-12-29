@@ -22,12 +22,24 @@ export function TemplateCard({ template, priority = false }) {
     <div className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
       <div className="relative bg-surface-muted p-3">
         <Link href={`/templates/${template.id}`} className="block overflow-hidden rounded-xl border border-border/60 bg-white">
-          <div className="flex items-center justify-center bg-surface-muted/40">
-            <TemplateThumbnail
-              template={template}
-              priority={priority}
-              className="w-full"
-            />
+          <div className="flex h-[255px] w-full items-center justify-center overflow-hidden bg-surface-muted/40 p-2">
+            <div
+              className={
+                template.canvas?.width / template.canvas?.height >= 2
+                  ? "w-full"
+                  : template.canvas?.height / template.canvas?.width >= 1.35
+                  ? "w-[68%] max-w-[190px]"
+                  : template.canvas?.width > template.canvas?.height
+                  ? "w-full"
+                  : "w-[82%] max-w-[210px]"
+              }
+            >
+              <TemplateThumbnail
+                template={template}
+                priority={priority}
+                className="w-full rounded-md shadow-xs"
+              />
+            </div>
           </div>
         </Link>
 

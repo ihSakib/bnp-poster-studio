@@ -129,6 +129,26 @@ export const CATEGORIES = [
     icon: "CalendarStar",
     accent: "#0F6B50",
   },
+  {
+    id: "election",
+    slug: "election",
+    nameBn: "নির্বাচনী পোস্টার",
+    nameEn: "Election Campaign",
+    description: "চেয়ারম্যান, মেম্বার ও সংসদ সদস্য পদপ্রার্থীর রঙিন ও সাদা-কালো নির্বাচনী পোস্টার।",
+    quick: true,
+    icon: "ClipboardCheck",
+    accent: "#0A4C8A",
+  },
+  {
+    id: "banners",
+    slug: "banners",
+    nameBn: "ব্যানার ও ফেস্টুন",
+    nameEn: "Banners & Festoons",
+    description: "র‍্যালি, তোরণ/গেইট, কর্মী সম্মেলন ও রাস্তার ফেস্টুনের প্রশস্ত প্রিন্ট ব্যানার।",
+    quick: true,
+    icon: "Flag",
+    accent: "#005E45",
+  },
 ];
 
 export const QUICK_CATEGORIES = CATEGORIES.filter((c) => c.quick);

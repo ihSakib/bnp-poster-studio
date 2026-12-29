@@ -2,10 +2,12 @@ import { celebrationTemplates } from "./configs/celebration";
 import { memorialTemplates } from "./configs/memorial";
 import { organizationalTemplates } from "./configs/organizational";
 import { eventProgramTemplates } from "./configs/programs";
+import { shorifStyleTemplates } from "./configs/shorifStyle";
 import { getOrganizationName } from "@/data/organizations";
 import { formatBnDayMonth } from "@/lib/utils/bengali";
 
 export const TEMPLATES = [
+  ...shorifStyleTemplates,
   ...celebrationTemplates,
   ...memorialTemplates,
   ...organizationalTemplates,

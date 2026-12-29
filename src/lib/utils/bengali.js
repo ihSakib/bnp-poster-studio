@@ -169,6 +169,38 @@ export const CANVAS_PRESETS = {
     height: 624,
     description: "ফেসবুক পেজ ও প্রোফাইল ব্যানার",
   },
+  festoon: {
+    id: "festoon",
+    label: "ফেস্টুন (২:৩ • ১০৮০×১৬২০)",
+    shortLabel: "ফেস্টুন",
+    width: 1080,
+    height: 1620,
+    description: "রাস্তা, মঞ্চ ও প্রতিষ্ঠাবার্ষিকী ফেস্টুন (৩×৫ ফুট অনুপাত)",
+  },
+  "banner-wide": {
+    id: "banner-wide",
+    label: "স্ট্রিট / র‍্যালি ব্যানার (৩:১)",
+    shortLabel: "ব্যানার ৩:১",
+    width: 1600,
+    height: 533,
+    description: "র‍্যালি, কর্মী সম্মেলন ও আলোচনা সভার প্রশস্ত ব্যানার (১০×৩ / ১২×৩ ফুট)",
+  },
+  "gate-banner": {
+    id: "gate-banner",
+    label: "গেইট / তোরণ ব্যানার (৪:১)",
+    shortLabel: "তোরণ ৪:১",
+    width: 1800,
+    height: 450,
+    description: "অনুষ্ঠানের তোরণ ও প্রধান গেইটের উপরের ব্যানার (১৮×৩ ফুট অনুপাত)",
+  },
+  virtual: {
+    id: "virtual",
+    label: "ভার্চুয়াল ব্যানার (১৬:৯)",
+    shortLabel: "১৬:৯",
+    width: 1280,
+    height: 720,
+    description: "লাইভ আলোচনা সভা, ওয়েবিনার ও ইউটিউব থাম্বনেইল",
+  },
 };
 
 export function getPresetByRatio(ratioId) {

@@ -18,6 +18,10 @@ export function DynamicFormRenderer({
   orgLogoUrl,
   onSaveOrgLogo,
   onRemoveOrgLogo,
+  hasLeaderStrip = false,
+  leaderPhotos = {},
+  onSaveLeaderPhoto,
+  onRemoveLeaderPhoto,
   photoAspect = 1,
 }) {
   const contentFields = fields.filter((f) => f.group === "content" && f.type !== "image");
@@ -39,7 +43,7 @@ export function DynamicFormRenderer({
             value={val}
             onChange={(e) => onChange(field.name, e.target.value)}
             placeholder={field.placeholder || `${field.label} লিখুন...`}
-            rows={3}
+            rows={field.rows || 3}
             maxLength={field.maxLength}
           />
         ) : (
@@ -81,11 +85,11 @@ export function DynamicFormRenderer({
 
       <div className="space-y-3.5">
         <h3 className="text-xs font-bold uppercase tracking-wide text-primary border-b border-border pb-1.5">
-          ছবি ও লোগো
+          ছবি, লোগো ও প্রতীক
         </h3>
         {hasSubjectMedia && (
           <ImageUploader
-            label="মূল ছবি (ব্যক্তি / অতিথি)"
+            label="মূল ছবি (ব্যক্তি / প্রার্থী / অতিথি)"
             previewUrl={subjectPhotoUrl}
             onSaveBlob={onSaveSubjectPhoto}
             onRemove={onRemoveSubjectPhoto}
@@ -96,7 +100,7 @@ export function DynamicFormRenderer({
           />
         )}
         <ImageUploader
-          label="শুভেচ্ছাকারীর ছবি (ঐচ্ছিক)"
+          label="শুভেচ্ছাকারীর / আয়োজকের ছবি (ঐচ্ছিক)"
           previewUrl={senderPhotoUrl}
           onSaveBlob={onSaveSenderPhoto}
           onRemove={onRemoveSenderPhoto}
@@ -106,15 +110,40 @@ export function DynamicFormRenderer({
           hint="প্রোফাইল থেকে স্বয়ংক্রিয়ভাবে লোড হয়"
         />
         <ImageUploader
-          label="সংগঠনের লোগো (ঐচ্ছিক)"
+          label="সংগঠনের লোগো / নির্বাচনী প্রতীক (ঐচ্ছিক)"
           previewUrl={orgLogoUrl}
           onSaveBlob={onSaveOrgLogo}
           onRemove={onRemoveOrgLogo}
           aspect={1}
           cropShape="rect"
           compact
-          hint="নিজস্ব প্রামাণ্য লোগো আপলোড করুন"
+          hint="নিজস্ব প্রামাণ্য লোগো বা প্রতীক আপলোড করুন"
         />
+
+        {hasLeaderStrip && (
+          <div className="space-y-2.5 pt-2 border-t border-border">
+            <p className="text-xs font-semibold text-muted-foreground">
+              উপরের সারির নেতৃবৃন্দের ছবি (ঐচ্ছিক — ৩টি স্লট)
+            </p>
+            {[
+              { key: "leader1", label: "শীর্ষ ছবি ১" },
+              { key: "leader2", label: "শীর্ষ ছবি ২" },
+              { key: "leader3", label: "শীর্ষ ছবি ৩" },
+            ].map((slot) => (
+              <ImageUploader
+                key={slot.key}
+                label={slot.label}
+                previewUrl={leaderPhotos[slot.key]}
+                onSaveBlob={(blob) => onSaveLeaderPhoto?.(slot.key, blob, slot.label)}
+                onRemove={() => onRemoveLeaderPhoto?.(slot.key)}
+                aspect={0.88}
+                cropShape="rect"
+                compact
+                hint="আপলোড করলে উপরের সারিতে দেখা যাবে"
+              />
+            ))}
+          </div>
+        )}
       </div>
 
       {senderFields.length > 0 && (

@@ -114,6 +114,7 @@ function PosterEditorWorkspace({
         showLogo: true,
         showSubjectPhoto: template?.hasSubjectPhoto !== false,
         showSenderPhoto: true,
+        showLeaderStrip: template?.hasLeaderStrip !== false,
         showFooter: true,
         showBadge: true,
         showOrnaments: true,
@@ -138,6 +139,9 @@ function PosterEditorWorkspace({
     sender: initialProject?.mediaIds?.sender || initialAutoProfile?.photoMediaId || null,
     logo: initialProject?.mediaIds?.logo || initialAutoProfile?.logoMediaId || null,
     customBg: initialProject?.mediaIds?.customBg || null,
+    leader1: initialProject?.mediaIds?.leader1 || null,
+    leader2: initialProject?.mediaIds?.leader2 || null,
+    leader3: initialProject?.mediaIds?.leader3 || null,
   }));
 
   const [mediaUrls, setMediaUrls] = useState({
@@ -145,6 +149,9 @@ function PosterEditorWorkspace({
     sender: null,
     logo: null,
     customBg: null,
+    leader1: null,
+    leader2: null,
+    leader3: null,
   });
 
   const [mobileTab, setMobileTab] = useState("form"); // form | preview | style
@@ -153,7 +160,7 @@ function PosterEditorWorkspace({
 
   // Keep object URLs synchronized with mediaIds from IndexedDB
   useEffect(() => {
-    const keys = ["subject", "sender", "logo", "customBg"];
+    const keys = ["subject", "sender", "logo", "customBg", "leader1", "leader2", "leader3"];
     let active = true;
     const createdUrls = [];
 
@@ -405,11 +412,11 @@ function PosterEditorWorkspace({
       </div>
 
       {/* Main 3-Column Editor Workspace */}
-      <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 lg:grid-cols-[360px_1fr_320px]">
+      <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 lg:grid-cols-[310px_minmax(0,1fr)_280px] xl:grid-cols-[350px_minmax(0,1fr)_310px] overflow-x-hidden">
         {/* LEFT SIDEBAR: Profile + Dynamic Form */}
         <aside
           className={cn(
-            "border-b lg:border-b-0 lg:border-r border-border bg-surface p-4 sm:p-5 lg:h-[calc(100vh-8rem)] lg:overflow-y-auto space-y-6",
+            "min-w-0 border-b lg:border-b-0 lg:border-r border-border bg-surface p-4 sm:p-5 lg:h-[calc(100vh-8rem)] lg:overflow-y-auto space-y-6",
             mobileTab !== "form" && "hidden lg:block"
           )}
         >
@@ -432,6 +439,14 @@ function PosterEditorWorkspace({
             orgLogoUrl={mediaUrls.logo}
             onSaveOrgLogo={(blob) => saveMediaBlob("logo", blob, "সংগঠনের লোগো")}
             onRemoveOrgLogo={() => removeMediaSlot("logo")}
+            hasLeaderStrip={Boolean(template.hasLeaderStrip)}
+            leaderPhotos={{
+              leader1: mediaUrls.leader1,
+              leader2: mediaUrls.leader2,
+              leader3: mediaUrls.leader3,
+            }}
+            onSaveLeaderPhoto={(slot, blob, label) => saveMediaBlob(slot, blob, label)}
+            onRemoveLeaderPhoto={(slot) => removeMediaSlot(slot)}
             photoAspect={photoAspect}
           />
         </aside>
@@ -439,7 +454,7 @@ function PosterEditorWorkspace({
         {/* CENTER: Live Canvas Preview */}
         <section
           className={cn(
-            "flex flex-col items-center justify-center bg-surface-muted/70 p-4 sm:p-8 lg:min-h-[calc(100vh-8rem)]",
+            "min-w-0 flex flex-col items-center justify-center bg-surface-muted/70 p-4 sm:p-6 lg:min-h-[calc(100vh-8rem)] overflow-hidden",
             mobileTab !== "preview" && "hidden lg:flex"
           )}
         >
@@ -449,6 +464,11 @@ function PosterEditorWorkspace({
             subjectPhotoUrl={mediaUrls.subject}
             senderPhotoUrl={mediaUrls.sender}
             orgLogoUrl={mediaUrls.logo}
+            leaderPhotos={{
+              leader1: mediaUrls.leader1,
+              leader2: mediaUrls.leader2,
+              leader3: mediaUrls.leader3,
+            }}
             customBgUrl={mediaUrls.customBg}
             styleOverrides={styleOverrides}
             visibility={visibility}
@@ -487,6 +507,9 @@ function PosterEditorWorkspace({
               >
                 <option value="hind">হিন্দ শিলিগুড়ি (আধুনিক)</option>
                 <option value="noto">নোটো সান্স বেঙ্গলি (স্পষ্ট ক্লাসিক)</option>
+                <option value="anek">অনেক বাংলা (বোল্ড ব্যানার)</option>
+                <option value="baloo">বালু দা ২ (উৎসব ও ক্যালিগ্রাফি)</option>
+                <option value="tiro">তিরো বাংলা (ক্লাসিক সেরিফ / শোক)</option>
                 <option value="inter">ইন্টার + বাংলা (মিশ্র)</option>
               </Select>
             </div>
@@ -727,16 +750,17 @@ function PosterEditorWorkspace({
                 <option value="photo-left">ছবি বাম পাশে</option>
                 <option value="square-frame">বর্গাকার ছবির ফ্রেম</option>
                 <option value="color-photo">রঙিন ছবি (স্মরণ পোস্টার)</option>
+                <option value="bw">সাদা-কালো প্রিন্ট (নির্বাচনী পোস্টার)</option>
               </Select>
             </div>
 
             <div className="space-y-2.5 pt-1">
               {[
-                { key: "showLogo", label: "লোগো স্থান দেখান" },
+                { key: "showLogo", label: "লোগো / প্রতীক স্থান দেখান" },
                 { key: "showBadge", label: "তারিখ / শিরোনাম ব্যাজ" },
-                { key: "showOrnaments", label: "ফ্রেম ও নকশা" },
+                { key: "showOrnaments", label: "ওয়েভ, ফ্রেম ও নকশা" },
                 { key: "showSenderPhoto", label: "শুভেচ্ছাকারীর ছবি" },
-                { key: "showFooter", label: "সৌজন্য ফুটার" },
+                { key: "showFooter", label: "সৌজন্য / আয়োজক ফুটার" },
               ].map((item) => (
                 <div key={item.key} className="flex items-center justify-between text-xs">
                   <span className="text-foreground font-medium">{item.label}</span>
@@ -747,6 +771,18 @@ function PosterEditorWorkspace({
                   />
                 </div>
               ))}
+              {template.hasLeaderStrip && (
+                <div className="flex items-center justify-between text-xs">
+                  <span className="text-foreground font-medium">উপরের সারির নেতৃবৃন্দের ছবি</span>
+                  <Switch
+                    checked={visibility.showLeaderStrip !== false}
+                    onCheckedChange={(val) =>
+                      setVisibility((p) => ({ ...p, showLeaderStrip: val }))
+                    }
+                    label="উপরের সারির নেতৃবৃন্দের ছবি"
+                  />
+                </div>
+              )}
               {template.hasSubjectPhoto && (
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-foreground font-medium">মূল ছবি দেখান</span>

@@ -7,9 +7,9 @@ import { TemplateThumbnail } from "@/components/poster/TemplateThumbnail";
 import { TEMPLATES } from "@/templates/registry";
 
 export function HeroSection() {
-  const previewA = TEMPLATES.find((t) => t.id === "tpl-foundation-traditional-01") || TEMPLATES[0];
-  const previewB = TEMPLATES.find((t) => t.id === "tpl-national-modern-01") || TEMPLATES[1];
-  const previewC = TEMPLATES.find((t) => t.id === "tpl-birthday-modern-01") || TEMPLATES[2];
+  const previewA = TEMPLATES.find((t) => t.id === "tpl-bd-anniversary-festoon-01") || TEMPLATES[0];
+  const previewB = TEMPLATES.find((t) => t.id === "tpl-bd-election-color-01") || TEMPLATES[1];
+  const previewC = TEMPLATES.find((t) => t.id === "tpl-bd-protest-poster-01") || TEMPLATES[2];
 
   return (
     <section className="relative overflow-hidden border-b border-border bg-surface">

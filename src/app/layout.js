@@ -1,4 +1,11 @@
-import { Hind_Siliguri, Noto_Sans_Bengali, Inter } from "next/font/google";
+import {
+  Hind_Siliguri,
+  Noto_Sans_Bengali,
+  Anek_Bangla,
+  Baloo_Da_2,
+  Tiro_Bangla,
+  Inter,
+} from "next/font/google";
 import "./globals.css";
 import { AppProviders } from "@/components/layout/AppProviders";
 import { AppShell } from "@/components/layout/AppShell";
@@ -17,6 +24,27 @@ const notoSansBengali = Noto_Sans_Bengali({
   display: "swap",
 });
 
+const anekBangla = Anek_Bangla({
+  subsets: ["bengali", "latin"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-anek-bangla",
+  display: "swap",
+});
+
+const balooDa2 = Baloo_Da_2({
+  subsets: ["bengali", "latin"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-baloo-da-2",
+  display: "swap",
+});
+
+const tiroBangla = Tiro_Bangla({
+  subsets: ["bengali", "latin"],
+  weight: ["400"],
+  variable: "--font-tiro-bangla",
+  display: "swap",
+});
+
 const inter = Inter({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -30,7 +58,7 @@ export const metadata = {
     template: "%s | বিএনপি পোস্টার স্টুডিও",
   },
   description:
-    "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) ও এর অঙ্গ-সহযোগী সংগঠনের জন্য টেমপ্লেট-ভিত্তিক বাংলা পোস্টার তৈরির আধুনিক ও নিরাপদ ব্রাউজার-ভিত্তিক স্টুডিও।",
+    "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) ও এর অঙ্গ-সহযোগী সংগঠনের জন্য ব্যানার, ফেস্টুন, নির্বাচনী পোস্টার ও স্মরণ কার্ড তৈরির আধুনিক ব্রাউজার-ভিত্তিক স্টুডিও।",
 };
 
 const themeScript = `
@@ -53,7 +81,7 @@ export default function RootLayout({ children }) {
     <html
       lang="bn"
       suppressHydrationWarning
-      className={`${hindSiliguri.variable} ${notoSansBengali.variable} ${inter.variable} h-full`}
+      className={`${hindSiliguri.variable} ${notoSansBengali.variable} ${anekBangla.variable} ${balooDa2.variable} ${tiroBangla.variable} ${inter.variable} h-full`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />

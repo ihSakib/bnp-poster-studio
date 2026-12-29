@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { BangladeshBannerEngine } from "./BangladeshBannerEngines";
 
 /**
  * Neutral corner ornament SVG used ONLY as decorative jamdani/frame flourish
@@ -303,6 +304,15 @@ function SenderFooterBar({
  * Resolve font family CSS string from preset token
  */
 function resolveFontFamily(fontKey) {
+  if (fontKey === "anek") {
+    return "var(--font-anek-bangla), var(--font-hind-siliguri), sans-serif";
+  }
+  if (fontKey === "baloo") {
+    return "var(--font-baloo-da-2), var(--font-hind-siliguri), sans-serif";
+  }
+  if (fontKey === "tiro") {
+    return "var(--font-tiro-bangla), var(--font-noto-bengali), serif";
+  }
   if (fontKey === "noto") {
     return "var(--font-noto-bengali), var(--font-hind-siliguri), sans-serif";
   }
@@ -318,6 +328,7 @@ export function PosterLayoutEngine({
   subjectPhotoUrl = null,
   senderPhotoUrl = null,
   orgLogoUrl = null,
+  leaderPhotos = {},
   customBgUrl = null,
   styleOverrides = {},
   visibility = {},
@@ -400,6 +411,30 @@ export function PosterLayoutEngine({
       )}
     </>
   );
+
+  // Dispatch authentic Bangladeshi street banner/festoon/mourning/election engines
+  if (config?.layoutEngine?.startsWith("bd-")) {
+    return (
+      <BangladeshBannerEngine
+        config={config}
+        values={values}
+        subjectPhotoUrl={subjectPhotoUrl}
+        senderPhotoUrl={senderPhotoUrl}
+        orgLogoUrl={orgLogoUrl}
+        leaderPhotos={leaderPhotos}
+        customBgUrl={customBgUrl}
+        palette={palette}
+        fontFamily={fontFamily}
+        titleScale={titleScale}
+        lineHeight={lineHeight}
+        letterSpacing={letterSpacing}
+        overlayOpacity={overlayOpacity}
+        visibility={visibility}
+        imageAdjust={imageAdjust}
+        layoutVariant={layoutVariant}
+      />
+    );
+  }
 
   // =========================================================================
   // 1) TRADITIONAL ORNATE (celebrations, birthdays, foundation, committee)
