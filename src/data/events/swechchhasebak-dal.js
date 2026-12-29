@@ -11,7 +11,7 @@ export const swechchhasebakDalEvents = [
     isPublished: true,
     description:
       "দুর্যোগে ও মানবসেবায় স্বেচ্ছাশ্রমের চেতনা ছড়িয়ে দিতে ১৯৮০ সালের ১৯ আগস্ট বাংলাদেশ জাতীয়তাবাদী স্বেচ্ছাসেবক দল প্রতিষ্ঠিত হয়।",
-    availableTemplates: ["tpl-foundation-modern-01", "tpl-foundation-traditional-01", "tpl-special-modern-01"],
+    availableTemplates: ["tpl-bd-anniversary-festoon-01", "tpl-foundation-traditional-01", "tpl-bd-points-festoon-01"],
     verificationStatus: "verified",
     sourceTitle: "Dhaka Tribune — 45th Founding Anniversary of Swechhasebak Dal",
     sourceUrl: "https://www.dhakatribune.com/bangladesh/politics/389362/45th-founding-anniversary-of-swechhasebak-dal",

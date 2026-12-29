@@ -11,7 +11,7 @@ export const mohilaDalEvents = [
     isPublished: true,
     description:
       "নারীর মর্যাদা, অধিকার ও ক্ষমতায়নের লক্ষ্যে ১৯৭৮ সালের ৯ সেপ্টেম্বর বাংলাদেশ জাতীয়তাবাদী মহিলা দল প্রতিষ্ঠিত হয়।",
-    availableTemplates: ["tpl-foundation-modern-01", "tpl-foundation-traditional-01", "tpl-greetings-modern-01"],
+    availableTemplates: ["tpl-bd-anniversary-festoon-01", "tpl-foundation-traditional-01", "tpl-bd-boishakh-festoon-01"],
     verificationStatus: "verified",
     sourceTitle: "BSS News — Mohila Dal 48th Founding Anniversary",
     sourceUrl: "https://www.bssnews.net/others/422508",

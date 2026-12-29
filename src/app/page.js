@@ -73,7 +73,7 @@ export default function HomePage() {
           <div>
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">জনপ্রিয় টেমপ্লেটসমূহ</h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              আধুনিক ও ঐতিহ্যবাহী — দুই ভিন্ন ধারার সম্পূর্ণ কার্যকর পোস্টার ডিজাইন
+              প্রতিষ্ঠাবার্ষিকী ফেস্টুন, স্ট্রিট ব্যানার, গেইট/তোরণ সেট, নির্বাচনী পোস্টার ও স্মরণ কার্ড
             </p>
           </div>
           <Link href="/templates" className="text-sm font-semibold text-primary hover:underline shrink-0 inline-flex items-center gap-1">

@@ -3,10 +3,14 @@ import { memorialTemplates } from "./configs/memorial";
 import { organizationalTemplates } from "./configs/organizational";
 import { eventProgramTemplates } from "./configs/programs";
 import { shorifStyleTemplates } from "./configs/shorifStyle";
+import { shorifPage1to3Templates } from "./configs/shorifPage1to3";
+import { shorifPage4to7Templates } from "./configs/shorifPage4to7";
 import { getOrganizationName } from "@/data/organizations";
 import { formatBnDayMonth } from "@/lib/utils/bengali";
 
 export const TEMPLATES = [
+  ...shorifPage1to3Templates,
+  ...shorifPage4to7Templates,
   ...shorifStyleTemplates,
   ...celebrationTemplates,
   ...memorialTemplates,

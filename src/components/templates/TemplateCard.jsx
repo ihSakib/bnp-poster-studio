@@ -16,7 +16,16 @@ export function TemplateCard({ template, priority = false }) {
   const isFav = favorites.includes(template.id);
 
   const preset = CANVAS_PRESETS[template.canvas?.ratioId];
-  const styleLabel = template.style === "traditional" ? "ঐতিহ্যবাহী" : "আধুনিক";
+  const styleLabel =
+    template.canvas?.ratioId === "gate-composite"
+      ? "তোরণ সেট"
+      : template.canvas?.ratioId === "banner-wide" || template.canvas?.ratioId === "gate-banner"
+      ? "স্ট্রিট ব্যানার"
+      : template.canvas?.ratioId === "festoon"
+      ? "ফেস্টুন"
+      : template.canvas?.ratioId === "virtual"
+      ? "ভার্চুয়াল"
+      : "ঐতিহ্যবাহী";
 
   return (
     <div className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">

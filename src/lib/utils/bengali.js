@@ -201,6 +201,14 @@ export const CANVAS_PRESETS = {
     height: 720,
     description: "লাইভ আলোচনা সভা, ওয়েবিনার ও ইউটিউব থাম্বনেইল",
   },
+  "gate-composite": {
+    id: "gate-composite",
+    label: "পূর্ণাঙ্গ তোরণ সেট (১৮×৩ + ১০×৩ ফুট)",
+    shortLabel: "তোরণ সেট",
+    width: 1600,
+    height: 980,
+    description: "উপরের গেইট ব্যানার ও দুই পাশের পিলার ফেস্টুনের সমন্বিত সেট",
+  },
 };
 
 export function getPresetByRatio(ratioId) {

@@ -156,9 +156,8 @@ export function TemplateGallery({
             onChange={(e) => setStyle(e.target.value)}
             aria-label="ডিজাইন স্টাইল ফিল্টার"
           >
-            <option value="all">সকল স্টাইল</option>
-            <option value="modern">আধুনিক (মিনিমাল)</option>
-            <option value="traditional">ঐতিহ্যবাহী (ক্লাসিক)</option>
+            <option value="all">সকল ঐতিহ্যবাহী ডিজাইন</option>
+            <option value="traditional">বাংলাদেশি রাজনৈতিক ব্যানার ও ফেস্টুন</option>
           </Select>
 
           <Select

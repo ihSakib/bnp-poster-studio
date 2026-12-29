@@ -11,7 +11,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "১৯৫২ সালের ভাষা আন্দোলনের বীর শহিদদের প্রতি গভীর শ্রদ্ধা ও বাংলা ভাষার মর্যাদা সমুন্নত রাখার অঙ্গীকারের দিন।",
-    availableTemplates: ["tpl-national-modern-01", "tpl-shahadat-traditional-01", "tpl-death-modern-01"],
+    availableTemplates: ["tpl-bd-solidarity-banner-01", "tpl-shahadat-traditional-01", "tpl-bd-mourning-banner-01"],
     verificationStatus: "verified",
     sourceTitle: "বাংলাদেশ জাতীয় দিবস তালিকা",
     sourceUrl: "https://en.wikipedia.org/wiki/International_Mother_Language_Day",
@@ -29,7 +29,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "১৯৭১ সালের মহান মুক্তিযুদ্ধ ও স্বাধীন বাংলাদেশের অভ্যুদয়ের স্মৃতিবহ গর্বের জাতীয় দিবস।",
-    availableTemplates: ["tpl-national-traditional-01", "tpl-national-modern-01"],
+    availableTemplates: ["tpl-national-traditional-01", "tpl-bd-solidarity-banner-01"],
     verificationStatus: "verified",
     sourceTitle: "বাংলাদেশ জাতীয় দিবস তালিকা",
     sourceUrl: "https://en.wikipedia.org/wiki/Independence_Day_(Bangladesh)",
@@ -47,7 +47,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "বাঙালির সর্বজনীন ঐতিহ্যবাহী উৎসব বাংলা নববর্ষের প্রথম দিন। শুভেচ্ছা ও সম্প্রীতির বার্তা প্রচারের উপযোগী দিন।",
-    availableTemplates: ["tpl-greetings-modern-01", "tpl-national-modern-01"],
+    availableTemplates: ["tpl-bd-boishakh-festoon-01", "tpl-bd-solidarity-banner-01"],
     verificationStatus: "verified",
     sourceTitle: "বাংলা বর্ষপঞ্জি",
     sourceUrl: "https://en.wikipedia.org/wiki/Pohela_Boishakh",
@@ -65,7 +65,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "বিশ্বব্যাপী শ্রমজীবী মানুষের অধিকার, ন্যায্য মজুরি ও সংহতির স্মরণে পালিত আন্তর্জাতিক শ্রমিক দিবস।",
-    availableTemplates: ["tpl-rally-traditional-01", "tpl-national-modern-01"],
+    availableTemplates: ["tpl-rally-traditional-01", "tpl-bd-solidarity-banner-01"],
     verificationStatus: "verified",
     sourceTitle: "International Workers' Day",
     sourceUrl: "https://en.wikipedia.org/wiki/International_Workers%27_Day",
@@ -83,7 +83,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "১৯৯০ সালের গণঅভ্যুত্থানের মধ্য দিয়ে ৬ ডিসেম্বর স্বৈরশাসনের অবসান ও গণতান্ত্রিক উত্তরণের ঐতিহাসিক দিন।",
-    availableTemplates: ["tpl-national-modern-01", "tpl-rally-modern-01"],
+    availableTemplates: ["tpl-bd-solidarity-banner-01", "tpl-bd-protest-poster-01"],
     verificationStatus: "verified",
     sourceTitle: "The Business Standard — Fall of Autocracy Day",
     sourceUrl: "https://www.tbsnews.net/bangladesh/fall-autocracy-day-today-1624511",
@@ -101,7 +101,7 @@ export const nationalEvents = [
     isPublished: true,
     description:
       "দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের পর ১৯৭১ সালের ১৬ ডিসেম্বর বাংলাদেশের চূড়ান্ত বিজয় অর্জিত হয়।",
-    availableTemplates: ["tpl-national-traditional-01", "tpl-national-modern-01", "tpl-greetings-modern-01"],
+    availableTemplates: ["tpl-national-traditional-01", "tpl-bd-solidarity-banner-01", "tpl-bd-boishakh-festoon-01"],
     verificationStatus: "verified",
     sourceTitle: "Victory Day (Bangladesh)",
     sourceUrl: "https://en.wikipedia.org/wiki/Victory_Day_(Bangladesh)",

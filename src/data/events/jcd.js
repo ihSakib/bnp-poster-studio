@@ -11,7 +11,7 @@ export const jcdEvents = [
     isPublished: true,
     description:
       "শিক্ষা, ঐক্য, প্রগতি—এই স্লোগান নিয়ে ১৯৭৯ সালের ১ জানুয়ারি বাংলাদেশ জাতীয়তাবাদী ছাত্রদল প্রতিষ্ঠিত হয়।",
-    availableTemplates: ["tpl-foundation-modern-01", "tpl-foundation-traditional-01", "tpl-rally-modern-01"],
+    availableTemplates: ["tpl-bd-anniversary-festoon-01", "tpl-foundation-traditional-01", "tpl-bd-protest-poster-01"],
     verificationStatus: "verified",
     sourceTitle: "Dhaka Tribune — Chhatra Dal 46th Founding Anniversary",
     sourceUrl: "https://www.dhakatribune.com/bangladesh/politics/369684/46th-founding-anniversary-of-jatiyatabadi-chhatra",

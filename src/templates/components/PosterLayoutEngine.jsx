@@ -2,6 +2,7 @@
 
 import React from "react";
 import { BangladeshBannerEngine } from "./BangladeshBannerEngines";
+import { ShorifGalleryEngine } from "./ShorifGalleryEngines";
 
 /**
  * Neutral corner ornament SVG used ONLY as decorative jamdani/frame flourish
@@ -411,6 +412,27 @@ export function PosterLayoutEngine({
       )}
     </>
   );
+
+  // Dispatch shorifart.com Pages 1-7 reference gallery engines
+  if (config?.layoutEngine?.startsWith("sa-")) {
+    return (
+      <ShorifGalleryEngine
+        config={config}
+        values={values}
+        subjectPhotoUrl={subjectPhotoUrl}
+        senderPhotoUrl={senderPhotoUrl}
+        orgLogoUrl={orgLogoUrl}
+        leaderPhotos={leaderPhotos}
+        customBgUrl={customBgUrl}
+        fontFamily={fontFamily}
+        titleScale={titleScale}
+        lineHeight={lineHeight}
+        letterSpacing={letterSpacing}
+        visibility={visibility}
+        imageAdjust={imageAdjust}
+      />
+    );
+  }
 
   // Dispatch authentic Bangladeshi street banner/festoon/mourning/election engines
   if (config?.layoutEngine?.startsWith("bd-")) {

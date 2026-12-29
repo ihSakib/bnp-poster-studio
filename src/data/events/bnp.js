@@ -11,7 +11,7 @@ export const bnpEvents = [
     isPublished: true,
     description:
       "১৯৭৮ সালের ১ সেপ্টেম্বর শহিদ রাষ্ট্রপতি জিয়াউর রহমান বাংলাদেশি জাতীয়তাবাদের আদর্শে বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) প্রতিষ্ঠা করেন।",
-    availableTemplates: ["tpl-foundation-traditional-01", "tpl-foundation-modern-01"],
+    availableTemplates: ["tpl-foundation-traditional-01", "tpl-bd-anniversary-festoon-01"],
     verificationStatus: "verified",
     sourceTitle: "BNP Official Leader & Party History",
     sourceUrl: "https://www.bnpbd.org/leader-details/shaheed-president-ziaur-rahman",
@@ -29,7 +29,7 @@ export const bnpEvents = [
     isPublished: true,
     description:
       "বিএনপির প্রতিষ্ঠাতা ও স্বাধীনতার ঘোষক শহিদ রাষ্ট্রপতি জিয়াউর রহমান ১৯৩৬ সালের ১৯ জানুয়ারি বগুড়ার বাগবাড়ীতে জন্মগ্রহণ করেন।",
-    availableTemplates: ["tpl-birthday-modern-01", "tpl-birthday-traditional-01"],
+    availableTemplates: ["tpl-bd-birthday-festoon-01", "tpl-birthday-traditional-01"],
     verificationStatus: "verified",
     sourceTitle: "Wikipedia — Ziaur Rahman",
     sourceUrl: "https://en.wikipedia.org/wiki/Ziaur_Rahman",
@@ -47,7 +47,7 @@ export const bnpEvents = [
     isPublished: true,
     description:
       "১৯৮১ সালের ৩০ মে চট্টগ্রামে একদল বিপথগামী সদস্যের হাতে শহিদ হন রাষ্ট্রপতি জিয়াউর রহমান। সারাদেশে দোয়া মাহফিল ও শ্রদ্ধাঞ্জলির মাধ্যমে দিবসটি পালিত হয়।",
-    availableTemplates: ["tpl-shahadat-traditional-01", "tpl-death-modern-01"],
+    availableTemplates: ["tpl-shahadat-traditional-01", "tpl-bd-mourning-banner-01"],
     verificationStatus: "verified",
     sourceTitle: "Wikipedia — Assassination of Ziaur Rahman",
     sourceUrl: "https://en.wikipedia.org/wiki/Assassination_of_Ziaur_Rahman",
@@ -65,7 +65,7 @@ export const bnpEvents = [
     isPublished: true,
     description:
       "১৯৭৫ সালের ৭ নভেম্বর সিপাহী-জনতার বিপ্লবের মধ্য দিয়ে জাতীয় সার্বভৌমত্ব রক্ষা ও বহুদলীয় গণতন্ত্রের পথ সূচিত হয়।",
-    availableTemplates: ["tpl-national-modern-01", "tpl-national-traditional-01", "tpl-rally-traditional-01"],
+    availableTemplates: ["tpl-bd-solidarity-banner-01", "tpl-national-traditional-01", "tpl-rally-traditional-01"],
     verificationStatus: "verified",
     sourceTitle: "BNP Official — Ziaur Rahman Profile",
     sourceUrl: "https://www.bnpbd.org/leader-details/shaheed-president-ziaur-rahman",

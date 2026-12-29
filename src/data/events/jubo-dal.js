@@ -11,7 +11,7 @@ export const juboDalEvents = [
     isPublished: true,
     description:
       "দেশের যুবসমাজকে সংগঠিত ও জাতি গঠনে সম্পৃক্ত করতে ১৯৭৮ সালের ২৭ অক্টোবর শহিদ রাষ্ট্রপতি জিয়াউর রহমান জাতীয়তাবাদী যুবদল প্রতিষ্ঠা করেন।",
-    availableTemplates: ["tpl-foundation-traditional-01", "tpl-foundation-modern-01", "tpl-rally-traditional-01"],
+    availableTemplates: ["tpl-foundation-traditional-01", "tpl-bd-anniversary-festoon-01", "tpl-rally-traditional-01"],
     verificationStatus: "verified",
     sourceTitle: "BSS News — Jubo Dal Founding Anniversary",
     sourceUrl: "https://www.bssnews.net/others/325751",

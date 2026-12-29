@@ -11,7 +11,7 @@ export const krishakDalEvents = [
     isPublished: true,
     description:
       "বিভিন্ন জেলা ও সংবাদ প্রতিবেদনে ১১ ডিসেম্বর প্রতিষ্ঠাবার্ষিকী পালিত হতে দেখা যায়। তবে বিএনপির অফিসিয়াল ওয়েবসাইটে ৩০ ডিসেম্বর ১৯৮০ উল্লেখ রয়েছে; তাই চূড়ান্ত যাচাইয়ের জন্য পর্যালোচনাধীন হিসেবে রাখা হয়েছে।",
-    availableTemplates: ["tpl-foundation-modern-01", "tpl-foundation-traditional-01"],
+    availableTemplates: ["tpl-bd-anniversary-festoon-01", "tpl-foundation-traditional-01"],
     verificationStatus: "needs_review",
     sourceTitle: "BSS News — Krishak Dal 46th Founding Anniversary Report",
     sourceUrl: "https://www.bssnews.net/district/455817",
@@ -29,7 +29,7 @@ export const krishakDalEvents = [
     isPublished: true,
     description:
       "বিএনপির অফিসিয়াল ওয়েবসাইট ও উইকিপিডিয়া অনুযায়ী ১৯৮০ সালের ৩০ ডিসেম্বর শহিদ রাষ্ট্রপতি জিয়াউর রহমান জাতীয়তাবাদী কৃষক দল প্রতিষ্ঠা করেন।",
-    availableTemplates: ["tpl-foundation-traditional-01", "tpl-foundation-modern-01"],
+    availableTemplates: ["tpl-foundation-traditional-01", "tpl-bd-anniversary-festoon-01"],
     verificationStatus: "verified",
     sourceTitle: "BNP Official — Jatiotabadi Krishak Dal",
     sourceUrl: "https://www.bnpbd.org/pages/krishak-dal",

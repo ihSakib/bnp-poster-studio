@@ -12,7 +12,7 @@ export const olamaDalEvents = [
     isPublished: false,
     description:
       "বাংলাদেশ জাতীয়তাবাদী ওলামা দলের সুনির্দিষ্ট প্রতিষ্ঠা তারিখ বিশ্বস্ত সূত্র থেকে যাচাই সাপেক্ষে প্রকাশ করা হবে।",
-    availableTemplates: ["tpl-foundation-modern-01"],
+    availableTemplates: ["tpl-bd-anniversary-festoon-01"],
     verificationStatus: "pending",
     sourceTitle: "যাচাইয়ের অপেক্ষায়",
     sourceUrl: "",
